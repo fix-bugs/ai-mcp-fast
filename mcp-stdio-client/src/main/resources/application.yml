@@ -1,0 +1,13 @@
+spring:
+  application:
+    name: ai-mcp-stdio-client
+  ai:
+    dashscope:
+      api-key: ${TONGYI_API_KEY}
+    mcp:
+      client:
+        enabled: true
+        toolcallback:
+          enabled: true
+        stdio:
+          servers-configuration: classpath:/mcp-servers-config.json

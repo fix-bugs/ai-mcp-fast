@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "book-tools": {
+      "command": "java",
+      "args": [
+        "-Dspring.ai.mcp.server.stdio=true",
+        "-Dspring.main.web-application-type=none",
+        "-Dlogging.pattern.console=",
+        "-jar",
+        "E:\\projs\\yzl\\ai\\ai-mcp-fast\\mcp-stdio-server\\target\\mcp-stdio-server.jar"
+      ],
+      "env": {}
+    }
+  }
+}
